@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>zysher的个人小站</title>
+<meta name="description" content="zysher 的个人小站 — 镜头对着世界，也对着自己">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231A1A1A'/%3E%3Ctext x='50' y='70' font-size='58' font-family='monospace' fill='%23FAFAF7' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#FAFAF7">
+<script>document.documentElement.classList.add('js');</script>
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css?v=13">
+</head>
+<body id="top">
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="side-mark" aria-hidden="true">zysher — photo · film · edit</div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<div id="progress"></div>
+
+<nav id="nav">
+  <a class="logo" href="#top">zysher</a>
+  <ul id="nav-links">
+    <li><a href="#about">关于</a></li>
+    <li><a href="#gallery">相册</a></li>
+    <li><a href="#sites">小站</a></li>
+    <li><a href="#github">开源</a></li>
+    <li><a href="#contact">联系</a></li>
+    <li><a href="#board">留言</a></li>
+  </ul>
+  <div class="nav-side">
+    <button id="theme-btn" aria-label="切换深浅色" type="button">
+      <svg class="ic-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ic-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <button id="burger" aria-label="菜单"><i></i><i></i></button>
+  </div>
+</nav>
+
+<!-- ===== 首屏 ===== -->
+<header class="hero">
+  <div class="hero-inner">
+    <h1 class="title" aria-label="zysher">
+      <span class="ltr" data-d="1">z</span><span class="ltr" data-d="2">y</span><span class="ltr" data-d="3">s</span><span class="ltr" data-d="4">h</span><span class="ltr" data-d="5">e</span><span class="ltr" data-d="6">r</span>
+    </h1>
+    <p class="hero-line">镜头对着世界，也对着自己。</p>
+    <p class="hero-meta">摄影&nbsp;·&nbsp;影像&nbsp;·&nbsp;剪辑</p>
+  </div>
+  <a class="scroll-down" href="#about" aria-label="向下滚动">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m0 0 6-6m-6 6-6-6"/></svg>
+  </a>
+</header>
+
+<main>
+
+  <!-- ===== 关于 ===== -->
+  <section id="about" class="sec">
+    <div class="sec-head reveal">
+      <h2>关于</h2>
+      <p class="sec-sub">一个收集时间的人</p>
+    </div>
+    <div class="about-text">
+      <p class="reveal">我是 zysher。</p>
+      <p class="reveal">平时举着相机到处走走，看到想留下来的画面，就按下快门。</p>
+      <p class="reveal">拍回来的素材常常躺很久，某个晚上忽然想剪了，就一部一部慢慢剪。</p>
+      <p class="reveal">不着急，也不太较劲——好看的东西值得等，日子也是。</p>
+      <p class="reveal">你在这里看到的，都是我认真留下的部分。</p>
+    </div>
+  </section>
+
+
+  <!-- ===== 相册 ===== -->
+  <section id="gallery" class="sec">
+    <div class="sec-head reveal">
+      <h2>相册</h2>
+      <p class="sec-sub">挑几张先挂在这里，其余都在影集</p>
+    </div>
+    <div class="clip reveal" data-clip="340">
+      <div class="gallery-grid">
+      <figure class="g-item reveal">
+        <span class="g-ph"><img class="ph-img" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/yy-web-album1-thumb-065.jpg" alt="相册一 · 65" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://zhileforzhizhe.github.io/album/img/album1/thumb/065.jpg'"></span>
+        <figcaption>相册一 · 65</figcaption>
+      </figure>
+      <figure class="g-item reveal">
+        <span class="g-ph"><img class="ph-img" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/yy-web-album1-thumb-067.jpg" alt="相册一 · 67" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://zhileforzhizhe.github.io/album/img/album1/thumb/067.jpg'"></span>
+        <figcaption>相册一 · 67</figcaption>
+      </figure>
+      <figure class="g-item reveal">
+        <span class="g-ph"><img class="ph-img" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/yy-web-album1-thumb-093.jpg" alt="相册一 · 93" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://zhileforzhizhe.github.io/album/img/album1/thumb/093.jpg'"></span>
+        <figcaption>相册一 · 93</figcaption>
+      </figure>
+      <figure class="g-item reveal">
+        <span class="g-ph"><img class="ph-img" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/yy-web-album2-thumb-005.jpg" alt="相册二 · 5" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://zhileforzhizhe.github.io/album/img/album2/thumb/005.jpg'"></span>
+        <figcaption>相册二 · 5</figcaption>
+      </figure>
+      <figure class="g-item reveal">
+        <span class="g-ph"><img class="ph-img" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/yy-web-album2-thumb-013.jpg" alt="相册二 · 13" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://zhileforzhizhe.github.io/album/img/album2/thumb/013.jpg'"></span>
+        <figcaption>相册二 · 13</figcaption>
+      </figure>
+      <figure class="g-item reveal">
+        <span class="g-ph"><img class="ph-img" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/yy-web-album2-thumb-108.jpg" alt="相册二 · 108" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://zhileforzhizhe.github.io/album/img/album2/thumb/108.jpg'"></span>
+        <figcaption>相册二 · 108</figcaption>
+      </figure>
+      <figure class="g-item reveal">
+        <span class="g-ph"><img class="ph-img" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/yy-web-album2-thumb-113.jpg" alt="相册二 · 113" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://zhileforzhizhe.github.io/album/img/album2/thumb/113.jpg'"></span>
+        <figcaption>相册二 · 113</figcaption>
+      </figure>
+      </div>
+    </div>
+    <button class="clip-toggle reveal" type="button" data-expand="展开相册" data-collapse="收起相册">展开相册</button>
+    <a class="gallery-link reveal" href="https://zhileforzhizhe.github.io/album/">
+      去影集看全部
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+    </a>
+  </section>
+
+  <!-- ===== 小站（超出高度可展开） ===== -->
+  <section id="sites" class="sec">
+    <div class="sec-head reveal">
+      <h2>小站</h2>
+      <p class="sec-sub">顺手做的几个小地方</p>
+    </div>
+    <div class="clip reveal" data-clip="300">
+      <div class="sites-list">
+        <a class="row" href="https://zhileforzhizhe.github.io/qianchuan-notes/" target="_blank" rel="noopener">
+          <span class="row-main">
+            <span class="row-title">千川投放经验笔记</span>
+            <span class="row-desc">零基础读懂抖音直播投流，还有一个可以练手的盯盘模拟器</span>
+          </span>
+          <span class="row-meta">
+            <span class="row-arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></span>
+          </span>
+        </a>
+        <a class="row" href="https://zhileforzhizhe.github.io/dlna-agreement/" target="_blank" rel="noopener">
+          <span class="row-main">
+            <span class="row-title">映存 · 用户服务协议</span>
+            <span class="row-desc">DLNA 投屏应用「映存」的服务条款</span>
+          </span>
+          <span class="row-meta">
+            <span class="row-arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></span>
+          </span>
+        </a>
+        <a class="row" href="https://zhileforzhizhe.github.io/dlna-privacy/" target="_blank" rel="noopener">
+          <span class="row-main">
+            <span class="row-title">映存 · 隐私政策</span>
+            <span class="row-desc">「映存」如何对待你的数据与隐私</span>
+          </span>
+          <span class="row-meta">
+            <span class="row-arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></span>
+          </span>
+        </a>
+        <a class="row" href="https://zhileforzhizhe.github.io/muzhe-vi/" target="_blank" rel="noopener">
+          <span class="row-main">
+            <span class="row-title">木哲 · VI 视觉识别手册</span>
+            <span class="row-desc">wood wisdom 品牌视觉识别手册，A4 横向 20 页（需密码访问）</span>
+          </span>
+          <span class="row-meta">
+            <span class="row-arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></span>
+          </span>
+        </a>
+      </div>
+    </div>
+    <button class="clip-toggle reveal" type="button" data-expand="查看全部小站" data-collapse="收起">查看全部小站</button>
+  </section>
+
+  <!-- ===== 开源项目 ===== -->
+  <section id="github" class="sec">
+    <div class="sec-head reveal">
+      <h2>开源项目</h2>
+      <p class="sec-sub">GitHub 上折腾的东西</p>
+    </div>
+    <div class="sites-list">
+      <a class="row reveal" href="https://github.com/zhileforzhizhe/archos-watch" target="_blank" rel="noopener">
+        <span class="row-main">
+          <span class="row-title">Archos 方屏手表深度改造</span>
+          <span class="row-desc">Archos teemo M2 240×240 方屏安卓手表深度改造：DeepSeek 手表版 + 呼噜守卫 + 全套自制系统应用</span>
+        </span>
+        <span class="row-meta">
+          <span class="row-dur">archos-watch</span>
+          <span class="row-arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></span>
+        </span>
+      </a>
+      <a class="row reveal" href="https://github.com/zhileforzhizhe/fuck-predick" target="_blank" rel="noopener">
+        <span class="row-main">
+          <span class="row-title">PreLook 反代套件</span>
+          <span class="row-desc">把 PreLook 平台算力反向代理成 OpenAI 兼容 API：Linux / Windows 反代 + 安卓 App，支持对话、生图（含参考图）、视频</span>
+        </span>
+        <span class="row-meta">
+          <span class="row-dur">fuck-predick</span>
+          <span class="row-arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></span>
+        </span>
+      </a>
+      <a class="row reveal" href="https://github.com/zhileforzhizhe/rubens-droidspaces-build" target="_blank" rel="noopener">
+        <span class="row-main">
+          <span class="row-title">红米 K50 容器内核自动编译流水线</span>
+          <span class="row-desc">GitHub Actions 一键编译：K50 官方内核 + DroidSpaces 容器补丁 + KernelSU，自动打出 AnyKernel3 刷机包</span>
+        </span>
+        <span class="row-meta">
+          <span class="row-dur">内核 · CI</span>
+          <span class="row-arrow"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></span>
+        </span>
+      </a>
+    </div>
+    <p class="works-note reveal">偶尔写点工具自己用&nbsp;·&nbsp;<a href="https://github.com/zhileforzhizhe?tab=repositories" target="_blank" rel="noopener">在 GitHub 看全部仓库</a></p>
+  </section>
+
+  <!-- ===== 联系 ===== -->
+  <section id="contact" class="sec">
+    <div class="sec-head reveal">
+      <h2>联系</h2>
+      <p class="sec-sub">说声你好</p>
+    </div>
+    <div class="contact-body">
+      <p class="contact-sub reveal">约拍、聊天，或者只是打个招呼，都可以。</p>
+      <div class="contact-links reveal">
+        <a class="btn magnetic" href="mailto:zhizhe731@gmail.com">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          zhizhe731@gmail.com
+        </a>
+        <a class="btn btn-ghost magnetic" href="https://github.com/zhileforzhizhe" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          GitHub
+        </a>
+      </div>
+      <p class="mail-note reveal">731 是谷歌邮箱随机后缀</p>
+    </div>
+  </section>
+
+  <!-- ===== 留言板（固定高度，可展开） ===== -->
+  <section id="board" class="sec">
+    <div class="sec-head reveal">
+      <h2>留言板</h2>
+      <p class="sec-sub">留下你来过的痕迹</p>
+    </div>
+    <div class="clip reveal" data-clip="520">
+      <div class="giscus-wrap">
+        <script src="https://giscus.app/client.js"
+          data-repo="zhileforzhizhe/zhileforzhizhe.github.io"
+          data-repo-id="R_kgDOWO9Rmg"
+          data-category="General"
+          data-category-id="DIC_kwDOWO9Rms4DNLxZ"
+          data-mapping="pathname"
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="top"
+          data-theme="https://zhileforzhizhe.github.io/assets/giscus-dark.css?v=1"
+          data-lang="zh-CN"
+          data-loading="lazy"
+          crossorigin="anonymous"
+          async></script>
+      </div>
+    </div>
+    <button class="clip-toggle reveal" type="button" data-expand="展开留言板" data-collapse="收起留言板">展开留言板</button>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    <span>© 2026 zysher</span>
+    <span class="foot-stats">
+      <span id="run-time">已运行 0 天 0 小时 0 分</span>
+      <span class="foot-sep">·</span>
+      <span id="busuanzi_container_site_uv">第 <span id="busuanzi_value_site_uv"></span> 位访客</span>
+    </span>
+  </p>
+</footer>
+
+<button id="totop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m0 0-6 6m6-6 6 6"/></svg>
+</button>
+
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script src="js/main.js?v=13"></script>
+</body>
+</html>
